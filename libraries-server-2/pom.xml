@@ -70,7 +70,7 @@
     </build>
 
     <properties>
-        <jetty.version>9.4.27.v20200227</jetty.version>
+        <jetty.version>9.4.30.v20200611</jetty.version>
         <alpn.version>8.1.11.v20170118</alpn.version>
     </properties>
 
