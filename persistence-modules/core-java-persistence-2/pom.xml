@@ -56,7 +56,7 @@
         <postgresql.version>42.2.5.jre7</postgresql.version>
         <mssql.driver.version>8.4.1.jre11</mssql.driver.version>
         <oracle.driver.version>10.2.0.4.0</oracle.driver.version>
-        <mysql.driver.version>8.0.22</mysql.driver.version>
+        <mysql.driver.version>8.0.27</mysql.driver.version>
     </properties>
 
 </project>
